@@ -137,8 +137,14 @@ export default function Home() {
           {project.kind === "djanggo" ? <DjanggoMockup /> : <div className="project-video-cover"><div className="monitor"><div className="monitor-display"><div className="monitor-camera" /><div className="monitor-screen">{project.image ? <img src={project.image} alt="Halaman masuk staf MeyJuice ERP" loading="lazy" /> : project.video ? <video src={project.video} autoPlay muted loop playsInline preload="metadata" aria-label={`${project.name} pratinjau aplikasi`} /> : <div className="acadagent-cover" aria-hidden="true"><svg viewBox="0 0 96 96" fill="none"><rect x="13" y="21" width="70" height="62" rx="11" stroke="currentColor" strokeWidth="4" /><path d="M13 39h70M32 14v14m32-14v14M30 60l11 11 24-25" stroke="currentColor" strokeWidth="4" strokeLinecap="round" /></svg></div>}</div><div className="monitor-chin" /></div><div className="monitor-stand" /><div className="monitor-foot" /></div></div>}
           <span className="project-open"><Arrow diagonal /></span>
         </div>
-        <div className="project-meta" lang={project.caseStudy ? "id" : undefined}><span className="eyebrow featured-label">{project.id} / {project.label}</span><h2>{project.name}</h2><span>{project.category}</span><p className="featured-description">{project.description}</p><span className="featured-action">{project.caseStudy ? "Lihat studi kasus" : "Lihat proyek"} <Arrow diagonal /></span></div>
+        <div className="project-meta" lang={project.caseStudy ? "id" : undefined}><span className="eyebrow featured-label">{project.id} / {project.label}</span><h2>{project.name}</h2><span>{project.category}</span><p className="featured-description">{project.description}</p>{project.website ? (
+            <div className="featured-actions">
+              <a className="live-site-link" href={project.website} target="_blank" rel="noreferrer">Buka situs Raffseal <Arrow diagonal /></a>
+              <Link className="featured-action" href={`/projects/${project.kind}`}>Lihat studi kasus <Arrow diagonal /></Link>
+            </div>
+          ) : <span className="featured-action">{project.caseStudy ? "Lihat studi kasus" : "Lihat proyek"} <Arrow diagonal /></span>}</div>
       </>;
+        if (project.website) return <article key={project.id} className={cardClass}>{content}</article>;
         return project.caseStudy ? (
           <Link key={project.id} className={cardClass} href={`/projects/${project.kind}`}>{content}</Link>
         ) : (

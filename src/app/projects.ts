@@ -68,6 +68,7 @@ export const projects = [
     context: "Proyek skripsi",
     stack: "Laravel, PostgreSQL, Next.js, TypeScript, Google Calendar API",
     demo: "https://skripsi-frontend-psi.vercel.app/",
+    video: "/video/acadagent-preview.mp4",
     url: "",
     caseStudy: {
       role: "Pengembangan full-stack",
