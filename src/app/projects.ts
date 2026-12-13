@@ -35,6 +35,7 @@ export const projects = [
     title: "Dashboard operasional untuk pemasok komponen industri",
     description: "Raffseal adalah aplikasi operasional yang tim saya bangun untuk PT Indonusa Raffseal, pemasok komponen industri. Saya mengembangkan backend Laravel untuk persetujuan pesanan pelanggan, pencatatan stok dari pembelian dan penjualan, serta riwayat aktivitas pengguna.",
     context: "Proyek klien", status: "Privat", stack: "PHP, Laravel, Filament, Livewire", url: "",
+    website: "https://indoraffseal.com/",
     video: "/video/raffseal-preview.mp4",
     caseStudy: {
       intro: "Raffseal membantu tim operasional memantau pesanan pelanggan, stok, pembelian, dan penjualan dalam satu dashboard. Proyek ini dikembangkan bersama tim untuk PT Indonusa Raffseal, dengan fokus kontribusi saya pada backend.",

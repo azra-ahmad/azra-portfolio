@@ -27,6 +27,7 @@ export default async function CaseStudyPage({ params }: Props) {
         <p className="eyebrow">{project.category}</p>
         <h1>{project.name}</h1>
         <p className="case-study-subtitle">{project.title}</p>
+        {project.website && <a className="text-link" href={project.website} target="_blank" rel="noreferrer">Buka situs Raffseal ↗</a>}
       </header>
       <p>{project.caseStudy.intro}</p>
       {project.caseStudy.sections.map(({ heading, paragraphs }) => (
